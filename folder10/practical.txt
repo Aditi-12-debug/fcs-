@@ -1,0 +1,67 @@
+Program 10
+Title: Cloud Computing Service and Deployment Models
+Aim
+To understand cloud computing fundamentals by identifying IaaS, PaaS and SaaS services and comparing
+public, private, hybrid and community deployment models through safe hands-on exploration.
+Theory
+• Cloud computing delivers computing resources such as servers, storage, networking, databases and software
+over a network on demand.
+• IaaS (Infrastructure as a Service) provides virtual machines, storage and networks. The provider manages
+physical infrastructure while the customer manages the guest operating system and applications.
+• PaaS (Platform as a Service) provides a managed runtime and development platform. The customer supplies
+application code while the provider manages the operating system, runtime and much of the scaling.
+• SaaS (Software as a Service) provides a complete application through a browser or client. The provider
+manages the application, platform and infrastructure, while the user manages data and account settings.
+• A public cloud is shared provider infrastructure accessed by many customers. A private cloud is dedicated to
+one organisation. A hybrid cloud connects private and public environments, while a community cloud is
+shared by organisations with common requirements.
+• The service-model stack moves responsibility from the customer toward the provider: IaaS gives the
+customer the most control, PaaS balances control and convenience, and SaaS gives the provider the most
+operational responsibility.
+Hands-on preparation
+Use the university cloud lab, a classroom demonstration, or an instructor-approved provider sandbox. Do not
+enter payment details or create billable resources. The practical can be completed by recording the service
+names, responsibilities and observations in the tables below; no personal account evidence is required.
+Steps
+1. Open the approved cloud learning environment and record the provider or sandbox name. Identify the
+dashboard, region/location selector and resource navigation menu.
+2. Demonstrate IaaS. Open the virtual-machine or compute service page, or study the instructor-provided IaaS
+example. Record the virtual machine, storage and network resources and identify which tasks remain the
+customer’s responsibility.
+3. Demonstrate PaaS. Open an approved managed application service such as App Service, App Engine, Cloud
+Run or Elastic Beanstalk, or use the instructor-provided example. Record which parts of the application stack
+are managed by the provider.
+4. Demonstrate SaaS. Open an instructor-approved browser application such as webmail, online documents, a
+learning-management system or GitHub. Identify the application as SaaS because the user consumes the finished
+software without managing its servers or runtime.
+5. Compare deployment models. Use the provider/instructor diagram or lab documentation to classify examples
+as public, private, hybrid or community. Record one reason for each classification and note the trade-off
+between control, isolation, cost and scalability.
+6. Complete the resource-safety check: stop or delete any temporary VM/application created for the lab, sign
+out, and verify that no paid resource remains active.
+
+Observation table
+• Service model | Example observed | Customer responsibility | Provider responsibility
+• IaaS | Virtual machine, storage or network | Operating system, applications and data | Physical servers,
+networking and virtualization
+• PaaS | Managed application platform | Application code and data | Infrastructure, operating system, runtime
+and scaling
+• SaaS | Browser-based finished application | User data and account settings | Application, platform,
+infrastructure and maintenance
+Deployment-model comparison
+• Public cloud | Shared provider infrastructure | Strength: rapid scaling; limitation: less physical control
+• Private cloud | Dedicated to one organisation | Strength: control and isolation; limitation: higher management
+cost
+• Hybrid cloud | Connected private and public environments | Strength: flexibility; limitation: integration and
+security complexity
+• Community cloud | Shared by organisations with common requirements | Strength: shared compliance and
+cost; limitation: narrower availability
+Program Output
+A completed observation table and deployment-model comparison showing the differences among IaaS, PaaS
+and SaaS and among public, private, hybrid and community clouds. No screenshots are required for this
+practical.
+Result
+The IaaS, PaaS and SaaS service models and the public, private, hybrid and community deployment models
+were compared. Temporary resources were handled safely, and the required evidence list identifies the
+screenshots needed to complete the practical.
+

@@ -1,0 +1,27 @@
+Program 5
+Title: Process creation using fork
+Aim
+To create a child process and observe parent and child process identifiers.
+Theory
+• A process is a running program with its own process identifier (PID).
+• fork() duplicates the caller and creates a parent-child relationship: the parent receives the child PID, the child
+receives zero, and a negative value indicates failure.
+• Scheduling is independent, so parent and child messages may appear in either order.
+• getpid() identifies the current process and getppid() identifies its parent.
+• Figure 28 shows the Vim source and Figure 29 shows the PID relationships. exec() and wait() remain for
+later work.
+Steps
+Create process.c in Vim, compile it with GCC and run the executable.
+mkdir -p ~/linux_practical_5
+cd ~/linux_practical_5
+vim process.c
+gcc process.c -o process
+./process
+The program uses the fork example supplied in the course slides.
+Program Output
+Figure 28: C source code in the terminal editor
+
+Figure 29: Compilation and parent-child process output
+Result
+fork() created a child process. The exec() and wait() demonstrations are pending.
+

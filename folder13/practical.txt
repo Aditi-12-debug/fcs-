@@ -1,0 +1,43 @@
+Program 13
+Title: Linux System Performance Monitoring
+Aim
+To analyse computer system performance by monitoring CPU utilization, memory usage, disk activity and
+running processes using Linux commands such as top, htop, vmstat, iostat and free.
+Theory
+• Performance monitoring observes how CPU time, memory, processes and input/output resources are being
+used. A single command gives only a partial view, so several tools are interpreted together.
+• `top` provides a live process list and CPU/memory summary. `htop` presents similar information in an
+interactive, colour-coded interface that is easier to navigate.
+• `free` reports total, used, free and available memory. `vmstat` samples processes, memory, paging, block I/O
+and CPU activity at regular intervals.
+• `iostat` reports CPU and block-device statistics, helping identify storage bottlenecks. High wait time or
+sustained disk activity can indicate I/O pressure rather than a CPU problem.
+Procedure
+1. Observe the live process table with `top`. Note the number of running processes, load average, CPU states and
+memory summary.
+Figure 13.1: `top` displaying the process list and live CPU/memory summary.
+2. Open `htop` and compare its interactive process view with `top`. Identify the process list, CPU bars, memory
+bar and process-state information.
+
+Figure 13.2: `htop` showing processes, priorities and CPU/memory bars.
+3. Measure memory and swap usage with `free -h`. Human-readable units make it easier to compare total, used,
+available and swap memory.
+Figure 13.3: `free -h` and system-information output used to inspect memory and the running Linux system.
+4. Run `vmstat` once and then with an interval, such as `vmstat 1 3`. Compare process, memory, swap, I/O and
+CPU columns across samples.
+
+Figure 13.4: `vmstat 1 3` showing repeated performance samples.
+5. Use `iostat` to inspect CPU and device-level I/O activity. Relate read/write rates and utilization to the CPU
+wait values shown by the other tools.
+Figure 13.5: `iostat` output with CPU and device statistics.
+6. Observe system activity while a package update or other controlled workload runs, then compare the
+monitoring values before and during the activity.
+
+Figure 13.6: Controlled package activity that can be correlated with monitoring output.
+Program Output
+A combined performance record was obtained using top, htop, free, vmstat and iostat. CPU utilisation, memory
+availability, process activity and disk I/O were observed and compared.
+Result
+Linux system performance was analysed successfully by combining process, memory, CPU and storage
+monitoring commands.
+

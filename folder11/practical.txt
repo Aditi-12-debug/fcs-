@@ -1,0 +1,47 @@
+Program 11
+Title: Creating and Configuring a Cloud-Based Virtual Machine
+Aim
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the
+virtual machine.
+Theory
+• A cloud virtual machine (VM) is a software-defined computer running on a provider’s physical
+data-centre infrastructure. It can be created, resized, stopped and removed through a web console.
+• An image, or machine image, supplies the operating system and initial software. The instance type
+determines virtual CPU, memory and other performance limits.
+• A key pair provides secure administrator access. A security group acts as a virtual firewall and
+controls which network connections can reach the VM.
+• Cloud VMs are useful because they can be provisioned quickly and scaled according to demand.
+The user is still responsible for operating-system updates, access permissions and safe removal of
+temporary resources.
+Procedure
+2. Open the compute service and choose Launch instance. Select an approved Linux image, a small
+lab-approved instance type and the required region.
+Figure 11.9: Launch-instance page with the selected Linux image.
+
+Figure 11.10: Reviewing the instance type and configuration options.
+Figure 11.11: Continuing the launch configuration.
+
+Figure 11.12: Selecting the machine image and checking instance details.
+3. Create or select a key pair, configure storage, and apply a restrictive security group. Launch the VM
+and wait for the instance status to become running.
+Figure 11.13: Selecting or creating the key pair for secure access.
+
+Figure 11.14: Reviewing storage and advanced instance settings.
+Figure 11.15: Confirming the key-pair selection before launch.
+
+Figure 11.16: Launch confirmation showing that the instance was created.
+Figure 11.17: Downloaded private-key file used for secure connection.
+Figure 11.18: EC2 instances page showing the created VM and its state.
+4. Connect to the running VM through the approved terminal or browser terminal. Verify the host
+identity and create a small working directory and text file.
+
+Figure 11.19: Verifying the home directory, creating cloudlab, and reading test.txt inside the VM.
+Figure 11.20: Checking the VM hostname, operating-system information and network address.
+Program Output
+A Linux cloud VM was provisioned with an operating-system image, instance type, storage, key pair
+and network rules. The VM was accessed successfully and basic file and system checks were
+performed.
+Result
+The cloud-based virtual machine was created and configured successfully. Basic Linux operations
+were executed on the running instance.
+

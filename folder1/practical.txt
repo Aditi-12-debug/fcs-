@@ -1,0 +1,113 @@
+Program 1
+a) Installation: Configuration & Customisations of Linux
+Aim
+To install and configure a Linux virtual machine, verify the GCC compiler and GNU Make, and compile and
+execute a simple C program.
+Theory
+• Linux is an open-source, Unix-like operating system whose kernel manages hardware, memory, files and
+processes.
+• A Linux distribution combines the kernel with utilities, a package manager and a desktop environment.
+• VirtualBox provides a controlled guest computer while the physical computer remains the host, allowing
+installation practice without repartitioning the host disk.
+• The VM needs suitable RAM, CPU time and virtual-disk space, but enough resources must remain available
+to the host.
+• The ISO starts the installer and the installed VM should later boot from its virtual hard disk. Figure 1 shows
+VM creation, Figure 2 shows RAM and disk choices, and Figure 3 shows the configured VM ready to start.
+Linux installation in VirtualBox
+The installation workflow is: obtain VirtualBox and a Linux ISO from their official sources, create a Linux
+virtual machine, assign suitable RAM and disk space, attach the ISO as the optical disk, and complete the on-
+screen installer. The exact values should be chosen for the available host hardware; the figures below are
+installation snapshots from the Lab No. 1 handout, cropped only to remove page whitespace.
+Installation steps
+1. Install Oracle VM VirtualBox and download an Ubuntu (or another chosen distribution) ISO.
+2. In VirtualBox, select New, name the machine, choose Linux and the matching distribution version, then
+continue to the hardware settings.
+3. Allocate enough RAM for the guest while leaving the host responsive. Create a virtual disk, select VDI,
+choose dynamically allocated storage, and set a suitable size.
+4. Open Settings, attach the downloaded ISO to the optical drive, review the boot and display settings, and start
+the virtual machine.
+5. Follow the installer for language, keyboard, time zone, user account and disk options. After the first reboot,
+eject the ISO so the VM boots from its virtual disk.
+6. Confirm that the installed Linux desktop starts. Guest Additions may then be enabled for improved display
+resizing and clipboard integration.
+
+Figure 1: Creating a new Linux virtual machine (installation snapshot)
+Figure 2: Selecting memory and virtual-disk options (installation snapshots)
+
+Figure 3: Virtual machine ready to start (installation snapshot)
+Installation note: The screenshots above are reproduced from the supplied Lab No. 1 PDF and are presented
+with neutral crops for consistent page layout. No command output or system value has been changed.
+
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+Theory
+• GCC is a toolchain made up of preprocessing, compilation, assembly and linking stages.
+• The preprocessor expands headers and macros; the compiler produces assembly; the assembler creates object
+code; and the linker combines objects with libraries into an executable.
+• The command gcc hello.c -o hello performs these stages and writes the final program as hello.
+• The /etc/os-release output identifies the distribution, gcc --version confirms the C compiler, and make --
+version confirms the build utility.
+• Figure 4 records the version checks and Figure 5 shows compilation and execution. A successful run returns
+status zero.
+Steps
+1. Display the Linux distribution information and verify the installed GCC and Make versions:
+cat /etc/os-release
+gcc --version
+make --version
+2. Create a working directory, enter it and create the C source file hello.c:
+mkdir -p ~/linux_practical_1
+cd ~/linux_practical_1
+cat > hello.c
+#include <stdio.h>
+int main(void)
+{
+printf("Hello! This is my Linux practical.\n");
+return 0;
+}
+3. Display the source code, compile it using GCC, and run the resulting executable:
+cat hello.c
+gcc hello.c -o hello
+./hello
+Program Output
+The system reports Ubuntu 26.04 LTS, GCC 15.2.0 and GNU Make 4.4.1. The program prints:
+Hello! This is my Linux practical.
+Figure 4: Linux distribution, GCC and Make versions
+
+Figure 5: C program compilation and execution
+Result
+The Linux distribution and installed development tools were verified, and the C program was compiled and
+executed successfully. The following section records timestamping and Makefile automation.
+
+c) Title: Time stamping and Makefile automation
+Aim
+To inspect and modify a file timestamp and automate compilation and execution using Make.
+Theory
+• File timestamps record metadata such as access, modification and status-change times.
+• stat displays these values, while touch -m changes only the modification time used in this exercise.
+• Make treats the Makefile as a dependency graph: a target depends on source files and its tab-indented recipe
+runs when the target needs updating.
+• Here, run depends on hello and hello depends on hello.c, so the build order is explicit.
+• Figure 6 compares timestamps before and after touch; Figure 7 shows Make compiling and running the
+program.
+Steps
+1. Inspect hello.c, set its modification time, and inspect it again:
+cd ~/linux_practical_1
+stat hello.c
+touch -m -t 202611251200 hello.c
+stat hello.c
+2. Create a Makefile in Vim or Nano containing these rules. The command lines begin with a tab:
+run: hello
+./hello
+hello: hello.c
+gcc hello.c -o hello
+3. Compile and execute using the Makefile:
+make -B run
+Program Output
+The modification time was set to 25 November 2026 at 12:00. Make compiled hello.c and ran the resulting
+program.
+Figure 6: File timestamps before and after modification
+
+Figure 7: Compilation and execution using Make
+Result
+File timestamping and Makefile-based compilation and execution were demonstrated. The installation and
+configuration work is documented in subsection a).
+

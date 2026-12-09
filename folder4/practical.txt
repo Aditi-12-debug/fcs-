@@ -1,0 +1,45 @@
+Program 4
+Title: Basic and user status commands
+Aim
+To inspect user identity, system status, command help and administrative access.
+Theory
+• whoami and id identify the effective user and group memberships, while who lists logged-in sessions.
+• uname -a and hostname describe the kernel and host; date and uptime report time and running duration.
+• free -h summarizes memory, tty identifies the terminal device, and history retrieves recent commands.
+• help documents shell built-ins, man documents external commands, and cal prints a calendar.
+• sudo authorizes one command with elevated privileges, while su starts a shell as another user.
+• Figures 22–27 show these categories of output, including the non-destructive reboot --help check.
+Steps
+whoami
+id
+who
+uname -a
+hostname
+date
+uptime
+free -h
+tty
+history | tail -n 10
+help cd
+man ls
+cal
+sudo whoami
+su - aditi
+whoami
+exit
+reboot --help
+Press q to close the manual. The reboot help was displayed without restarting the system.
+
+Program Output
+Figure 22: User and system information
+Figure 23: Uptime and memory statistics
+
+Figure 24: Help for cd
+Figure 25: Manual page for ls
+
+Figure 26: Calendar and sudo
+Figure 27: Switching user and checking account privileges
+Result
+User, system status and help commands were demonstrated. The who command produced no output in this
+session.
+

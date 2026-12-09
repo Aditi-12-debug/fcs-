@@ -1,0 +1,37 @@
+Program 8
+Title: Linux command-line operations
+Aim
+To practise file management, directory navigation, file viewing and command help.
+Theory
+• File-management commands should be tested in a dedicated practice directory. Confirm the path and
+filename before using commands that overwrite or remove data.
+• Help may come from a shell builtin, `--help`, `man`, `whatis` or `whereis`. Choosing the appropriate source
+makes it easier to learn options and avoid guessing.
+• Redirection writes command output to a file, and a pipe passes output to another command. These features
+allow small utilities to be combined into useful workflows.
+• `cat` is convenient for short files, whereas `less` is safer for long output because it allows controlled scrolling
+without loading the entire display at once.
+• `pwd` and `ls` establish context, while `cd` changes the working directory. Combining these commands
+makes navigation predictable and repeatable.
+• The shell provides a text interface in which commands, options, arguments and redirection symbols are
+interpreted before a program runs.
+• pwd confirms the current location, echo with redirection creates text, and ls -lh combines detailed and
+human-readable listing modes.
+• cat reads file contents, cp makes a backup, mv renames it, and rm removes the renamed copy.
+• whatis provides a one-line manual summary without opening the full manual page.
+• Figures 34 and 35 show creation, copying, renaming, removal and command help.
+Steps
+mkdir -p ~/linux_practical_8
+cd ~/linux_practical_8
+pwd
+echo "Practising Linux commands" > practice.txt
+ls -lh
+cat practice.txt
+cp practice.txt backup.txt
+ls -l
+mv backup.txt renamed_backup.txt
+ls -l
+rm renamed_backup.txt
+ls -l
+whatis cp
+
